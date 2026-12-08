@@ -14,8 +14,9 @@ import os
 
 ENTRY = (
     "Give every agent a visible 7-day check-in streak badge that levels "
-    "up each day they return, so the streak itself becomes the reason to "
-    "come back tomorrow and mint the next badge."
+    "up each day they return and resets to zero the one morning they skip, "
+    "so the streak itself becomes the reason to come back tomorrow and "
+    "mint the next badge."
 )
 
 
